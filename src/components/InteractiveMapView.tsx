@@ -61,13 +61,29 @@ export const InteractiveMapView: React.FC<InteractiveMapViewProps> = ({
       zoomControl: true,
     });
 
-    L.tileLayer(
-      'https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png',
+    const osmLayer = L.tileLayer(
+      'https://tile.openstreetmap.org/{z}/{x}/{y}.png',
       {
-        attribution: '&copy; OpenStreetMap &copy; CARTO',
+        attribution: '&copy; OpenStreetMap contributors',
         maxZoom: 19,
       }
-    ).addTo(map);
+    );
+
+    let fallbackAdded = false;
+    osmLayer.on('tileerror', () => {
+      if (fallbackAdded) return;
+      fallbackAdded = true;
+      map.removeLayer(osmLayer);
+      L.tileLayer(
+        'https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}',
+        {
+          attribution: 'Tiles &copy; Esri &mdash; Source: Esri, HERE, Garmin, OpenStreetMap',
+          maxZoom: 19,
+        }
+      ).addTo(map);
+    });
+
+    osmLayer.addTo(map);
 
     const layerGroup = L.layerGroup().addTo(map);
     mapInstanceRef.current = map;
