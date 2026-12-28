@@ -1,0 +1,6 @@
+{
+  "name": "Valencia Viva — Audioguida Multimediale",
+  "description": "Audioguida turistica interattiva di Valencia con sintesi vocale in italiano, mappa della città, consigli gastronomici e itinerari da 2, 3 e 4 giorni.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

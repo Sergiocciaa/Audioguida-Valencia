@@ -1,0 +1,80 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@theme {
+  --font-serif: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #FBF9F4;
+    color: #18181B;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-serif);
+  }
+}
+
+@keyframes soundbar {
+  0%, 100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.animate-soundbar-1 {
+  animation: soundbar 0.85s ease-in-out infinite;
+  transform-origin: bottom;
+}
+
+.animate-soundbar-2 {
+  animation: soundbar 0.65s ease-in-out 0.15s infinite;
+  transform-origin: bottom;
+}
+
+.animate-soundbar-3 {
+  animation: soundbar 0.95s ease-in-out 0.3s infinite;
+  transform-origin: bottom;
+}
+
+.animate-soundbar-4 {
+  animation: soundbar 0.72s ease-in-out 0.1s infinite;
+  transform-origin: bottom;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-soundbar-1,
+  .animate-soundbar-2,
+  .animate-soundbar-3,
+  .animate-soundbar-4 {
+    animation: none;
+    transform: scaleY(0.75);
+  }
+}
+
+/* Clean Mediterranean styling for Leaflet popups & containers */
+.leaflet-container {
+  font-family: var(--font-sans);
+  background-color: #EEF2F5;
+  z-index: 1;
+}
+
+.valencia-custom-pin {
+  background: transparent;
+  border: none;
+}
+
+/* Hide scrollbars on horizontal filter rails while keeping scrollability */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
