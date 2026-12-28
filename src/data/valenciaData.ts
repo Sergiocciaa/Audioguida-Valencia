@@ -1,3 +1,4 @@
+import { GUIDE_IMAGES } from '../assets/guideImages';
 import { DistrictName, FoodCategory, GastronomyVenue, ItineraryPlan, Monument } from '../types/guide';
 
 export const DISTRICTS: DistrictName[] = [
@@ -27,7 +28,7 @@ export const MONUMENTS: Monument[] = [
     audioScript:
       'Benvenuti davanti alla Cattedrale di Santa Maria, eretta a partire dal tredicesimo secolo sullo stesso luogo che ospitò prima un tempio romano e poi la grande moschea della città. Osservate come le sue tre porte raccontino secoli di storia dell arte: la sobria Porta del Palau in stile romanico, la Porta degli Apostoli gotica e la monumentale Porta dei Ferri barocca su Piazza della Regina. Proprio davanti alla Porta degli Apostoli si riunisce ogni giovedì alle dodici il millenario Tribunale delle Acque, fondato nel novecentosessanta dopo Cristo e riconosciuto dall Unesco come l istituzione giuridica più antica d Europa, dove otto rappresentanti risolvono in valenciano le dispute sull irrigazione della huerta. All interno della Cattedrale potrete ammirare gli affreschi rinascimentali della volta dell abside, il patrimonio della famiglia Borgia e una cappella con due tele di Francisco de Goya, fino a giungere nella raccolta Cappella del Santo Calice. Qui riposa la coppa dell Ultima Cena portata a Valencia nel millequattrocentoventiquattro da re Alfonso il Magnanimo, riconosciuta dal Vaticano e al centro del Giubileo del Santo Calice tra l ottobre duemilaventicinque e l ottobre duemilaventisei. Prima di proseguire, salite i duecentosette gradini a chiocciola del Miguelete, il campanile gotico alto quasi cinquantuno metri costruito tra il milletrecentottantuno e il millequattrocentoventiquattro, le cui campane suonano ancora manualmente in un rituale dichiarato patrimonio culturale.',
     imageKeyword: 'Valencia Cathedral',
-    imageSrc: '/src/assets/images/valencia_cathedral_miguelete_1798493714748.jpg',
+    imageSrc: GUIDE_IMAGES.cathedralMiguelete,
     coordinates: [39.4756, -0.3752],
     address: 'Plaza de la Reina, s/n, Ciutat Vella, Valencia',
     visitMinutes: 65,
@@ -62,7 +63,7 @@ export const MONUMENTS: Monument[] = [
     audioScript:
       'Di fronte al Mercato Centrale si innalza il monumento simbolo del Secolo d Oro valenciano: la Lonja de la Seda, o Loggia dei Mercanti, iniziata nel quindicesimo secolo dallo scalpellino Pere Compte e dichiarata Patrimonio dell Umanità dall Unesco nel millenovecentonovantasei. Nel Quattrocento Valencia era crocevia mondiale del commercio della seta, e questo palazzo civile riuniva gli affari, il prestigio e l arte gotica in quattro ambienti straordinari. Entrate nella celebre Sala delle Contrattazioni, chiamata anche Sala delle Colonne, e lasciatevi sorprendere dalle ventiquattro eleganti colonne elicoidali che salgono come tronchi di palma verso le volte a crociera, mentre un iscrizione latina lungo le pareti invita i mercanti a commerciare con giustizia e senza inganno. Visitate poi il Padiglione del Consolato del Mare con il suo splendido soffitto dorato nella Camera Principale, attraversate il profumato Patio de los Naranjos pieno di alberi d arancio e alzate gli occhi alla Torre, che un tempo fungeva da prigione per i commercianti con debiti insoluti. Prima di andarvene, osservate i doccioni e le mensole scolpite sulla facciata esterna: i maestri medievali vi nascosero figure satiriche e scene curiose tutte da scoprire.',
     imageKeyword: 'La Lonja de la Seda Valencia',
-    imageSrc: '/src/assets/images/valencia_lonja_seda_1798493715324.jpg',
+    imageSrc: GUIDE_IMAGES.lonjaSeda,
     coordinates: [39.4744, -0.3784],
     address: 'Plaza del Mercado, s/n, Ciutat Vella, Valencia',
     visitMinutes: 50,
@@ -80,7 +81,7 @@ export const MONUMENTS: Monument[] = [
     audioScript:
       'Attraversate la piazzetta davanti alla Lonja per entrare in una delle più grandi cattedrali della gastronomia europea: il Mercato Centrale di Valencia, realizzato tra il millenovecentoquattordici e il millenovecentoventotto in stile eclettico premodernista. Su una superficie di oltre ottomila metri quadrati si snodano lunghe corsie tagliate da due grandi arterie, dove operano novecentocinquantanove bancarelle di prodotti freschi della huerta e del mare. Alzate lo sguardo verso la grande cupola in ferro, vetro policromo e ceramica, decorata con arance e spighe, e cercate sul colmo dell edificio la celebre banderuola chiamata la cotorra del mercat, il pappagallo che secondo la tradizione popolare simboleggia il vivace chiacchiericcio e gli odori del mercato. Qui potrete osservare i valenciani fare la spesa quotidiana tra pomodori dell orto, zafferano, pesce azzurro e clóchinas, e fermarvi al volo per una spremuta o una tapa al bancone.',
     imageKeyword: 'Mercado Central Valencia',
-    imageSrc: '/src/assets/images/valencia_mercado_central_1798493715755.jpg',
+    imageSrc: GUIDE_IMAGES.mercadoCentral,
     coordinates: [39.4736, -0.3789],
     address: 'Plaza del Mercado, s/n, Ciutat Vella, Valencia',
     visitMinutes: 45,
@@ -280,7 +281,7 @@ export const MONUMENTS: Monument[] = [
     audioScript:
       'All estremità orientale del Giardino del Turia si apre lo scenario simbolo della Valencia contemporanea: la Città delle Arti e delle Scienze, estesa su trecentocinquantamila metri quadrati progettati da Santiago Calatrava insieme a Félix Candela. Sei edifici iconici si specchiano in lunghe vasche d acqua turchese: il maestoso Palau de les Arts con un palcoscenico operistico tra i più avanzati al mondo; l Hemisfèric, inaugurato nel millenovecentonovantotto come un gigantesco occhio lungo oltre cento metri che racchiude un cinema digitale Imax tre D e planetario; il Museo delle Scienze che ricorda un grande scheletro bianco all insegna del motto È vietato non toccare, non sentire, non pensare; la passeggiata fiorita sopraelevata dell Umbracle, che nelle sere estive si anima di terrazze all aperto; l ellittica Àgora, oggi sede multidisciplinare del CaixaForum Valencia; e infine l Oceanogràfic, il più grande centro di ricerca ed ecosistemi marini d Europa.',
     imageKeyword: 'Valencia City of Arts and Sciences',
-    imageSrc: '/src/assets/images/valencia_arts_sciences_1798493714602.jpg',
+    imageSrc: GUIDE_IMAGES.artsSciences,
     coordinates: [39.4549, -0.3504],
     address: 'Av. del Professor López Piñero, 1-7, Valencia',
     visitMinutes: 130,
@@ -331,7 +332,7 @@ export const MONUMENTS: Monument[] = [
     audioScript:
       'Venticinque minuti dal centro bastano per ritrovarsi davanti ai venti chilometri di sabbia fine e Bandiera Blu della costa valenciana. Passeggiate lungo il viale di palme tra le spiagge urbane della Malvarrosa e del Cabanyal, poi addentratevi nelle stradine del quartiere marinaro di El Cabanyal per scoprire l originale modernismo popolare sulle facciate a maioliche colorate delle antiche case dei pescatori, dove si respira ancora la devozione della Semana Santa Marinera e si possono visitare i Cantieri Navali Reali, il Museo del Riso e la villa dello scrittore Vicente Blasco Ibáñez. Proseguendo verso sud entrerete nella moderna Marina di Valencia, dove i capannoni storici e l Edificio dell Orologio dialogano con le terrazze sospese sul mare del Veles e Vents, progettato da David Chipperfield e Fermín Vázquez, oggi vivace polo di sport nautici, musica e ristorazione vista porto.',
     imageKeyword: 'Playa de la Malvarrosa and Marina Valencia',
-    imageSrc: '/src/assets/images/valencia_malvarrosa_cabanyal_1798493716508.jpg',
+    imageSrc: GUIDE_IMAGES.malvarrosaCabanyal,
     coordinates: [39.4685, -0.3248],
     address: 'Passeig Marítim e Muelle de la Aduana (La Marina), Valencia',
     visitMinutes: 100,
@@ -387,7 +388,7 @@ export const GASTRONOMY_VENUES: GastronomyVenue[] = [
     audioScript:
       'A due passi dalla spiaggia della Malvarrosa, Casa Carmela custodisce dal millenovecentoventidue il rito più puro della paella valenciana. Nata come baracca di pescatori frequentata dal pittore Joaquín Sorolla, prepara il piatto simbolo di Valencia rigorosamente sul fuoco vivo di legna d arancio, utilizzando riso della varietà locale, pollo, coniglio, fagioli garrofó, taccole verdi, zafferano e rosmarino, e persino le lumache vaquetas nella ricetta più antica. Come insegnano i valenciani, la paella è un momento sociale da condividere al centro del tavolo, contendendosi i chicchi tostati e croccanti del socarrat sul fondo della padella.',
     imageKeyword: 'Paella Valenciana Casa Carmela',
-    imageSrc: '/src/assets/images/valencia_paella_tradicional_1798493716288.jpg',
+    imageSrc: GUIDE_IMAGES.paellaTradicional,
     coordinates: [39.4774, -0.3248],
   },
   {

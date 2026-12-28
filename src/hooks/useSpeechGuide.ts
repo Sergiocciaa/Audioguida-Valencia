@@ -102,26 +102,48 @@ export function useSpeechGuide() {
   }, [queueIndex]);
 
   useEffect(() => {
-    if (typeof window === 'undefined' || !('speechSynthesis' in window)) {
-      setTtsSupported(false);
-      return;
-    }
-
-    const loadVoices = () => {
-      const voices = window.speechSynthesis.getVoices();
-      const best = selectBestItalianVoice(voices);
-      voiceRef.current = best;
-      if (best) {
-        setSelectedVoiceName(best.name);
+    try {
+      if (
+        typeof window === 'undefined' ||
+        !('speechSynthesis' in window) ||
+        !window.speechSynthesis
+      ) {
+        setTtsSupported(false);
+        return;
       }
-    };
 
-    loadVoices();
-    window.speechSynthesis.addEventListener('voiceschanged', loadVoices);
-    return () => {
-      window.speechSynthesis.removeEventListener('voiceschanged', loadVoices);
-      window.speechSynthesis.cancel();
-    };
+      const synth = window.speechSynthesis;
+
+      const loadVoices = () => {
+        try {
+          const voices = synth.getVoices();
+          const best = selectBestItalianVoice(voices);
+          voiceRef.current = best;
+          if (best) {
+            setSelectedVoiceName(best.name);
+          }
+        } catch {
+          // Ignore voice enumeration errors in restricted environments
+        }
+      };
+
+      loadVoices();
+      if (typeof synth.addEventListener === 'function') {
+        synth.addEventListener('voiceschanged', loadVoices);
+      }
+      return () => {
+        try {
+          if (typeof synth.removeEventListener === 'function') {
+            synth.removeEventListener('voiceschanged', loadVoices);
+          }
+          synth.cancel();
+        } catch {
+          // Ignore cleanup errors
+        }
+      };
+    } catch {
+      setTtsSupported(false);
+    }
   }, []);
 
   const speakSentenceAt = useCallback(

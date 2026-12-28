@@ -15,6 +15,7 @@ import { InteractiveMapView } from './components/InteractiveMapView';
 import { ItinerariesView } from './components/ItinerariesView';
 import { MonumentCard } from './components/MonumentCard';
 import { StickyAudioPlayer } from './components/StickyAudioPlayer';
+import { GUIDE_IMAGES } from './assets/guideImages';
 import {
   DISTRICTS,
   FOOD_CATEGORIES,
@@ -213,7 +214,7 @@ export default function App() {
 
             <div className="lg:col-span-5 relative min-h-[200px] sm:min-h-[240px] lg:min-h-full bg-[#E0F2FE]">
               <img
-                src="/src/assets/images/valencia_arts_sciences_1798493714602.jpg"
+                src={GUIDE_IMAGES.artsSciences}
                 alt="Città delle Arti e delle Scienze di Valencia al tramonto"
                 referrerPolicy="no-referrer"
                 className="w-full h-full lg:h-full object-cover"
