@@ -46,6 +46,7 @@ export const MONUMENTS: Monument[] = [
     audioScript:
       'Aprite lo sguardo su Plaza de la Virgen, il salotto più antico e simbolico di Valencia. Qui sorge la Basilica della Virgen de los Desamparados, il principale edificio religioso costruito in città nel diciassettesimo secolo e dedicato alla patrona, che ospita al suo interno il Museo Mariano con cinque secoli di opere d arte dal Rinascimento al Modernismo. Proprio accanto alla Basilica si estende uno dei centri archeologici più importanti d Europa: il Museo Archeologico dell Almoina, in Plaza Décimo Junio Bruto. Scendendo sotto il livello della piazza camminerete letteralmente attraverso oltre duemila anni di storia, dalla fondazione romana di Valentia nel centotrentotto avanti Cristo, con le terme, il foro e le strade lastricate, fino alle testimonianze visigote e islamiche. A pochi metri, in Plaza del Arzobispo, la cripta archeologica di San Vicente Mártir conserva una cappella funeraria visigota del sesto secolo e ricorda la prigionia del santo martire nel quarto secolo.',
     imageKeyword: 'Plaza de la Virgen Valencia',
+    imageSrc: GUIDE_IMAGES.almoinaBasilica,
     svgVariant: 'almoina',
     coordinates: [39.4765, -0.3751],
     address: 'Plaza de la Virgen e Plaza Décimo Junio Bruto, Ciutat Vella, Valencia',
@@ -97,6 +98,7 @@ export const MONUMENTS: Monument[] = [
     audioScript:
       'Accedere alla Chiesa di San Nicola attraverso uno stretto vicolo del centro storico non prepara in alcun modo allo stupore che vi attende oltre la porta. L edificio conserva una struttura gotica medievale raccolta e discreta, ma tra la fine del Seicento e l inizio del Settecento le sue volte e l abside vennero completamente ricoperte da quasi duemila metri quadrati di spettacolari affreschi barocchi dipinti da Dionís Vidal su progetto di Antonio Palomino. Riportati oggi al loro pieno splendore cromatico, gli affreschi raccontano la vita di San Nicola di Bari e San Pietro Martire in un tripudio di prospettive illusorie, angeli, oro e luce, meritando a pieno titolo il soprannome di Cappella Sistina di Valencia. Sedetevi per qualche minuto ad ammirare il dialogo tra architettura gotica e pittura barocca, un autentico gioiello di arte sacra valenciana.',
     imageKeyword: 'Iglesia de San Nicolas Valencia',
+    imageSrc: GUIDE_IMAGES.sanNicolas,
     svgVariant: 'san_nicolas',
     coordinates: [39.4763, -0.3785],
     address: 'Calle de los Caballeros, 35, Ciutat Vella, Valencia',
@@ -114,6 +116,7 @@ export const MONUMENTS: Monument[] = [
     audioScript:
       'Tra il Mercato Centrale e la Cattedrale si nasconde uno degli interventi urbanistici più originali dell Ottocento spagnolo: Plaza Redonda, che i valenciani chiamano affettuosamente el clot, ovvero il buco. Progettata a pianta perfettamente circolare e recentemente restaurata con una moderna copertura centrale aperta sul cielo, questa piazza raccolta ospita storiche botteghe di artigianato tradizionale, merletti a tombolo, ceramiche dipinte a mano, tessuti e souvenir autentici. Uscendo da uno dei quattro passaggi ad arco raggiungerete subito la vicina Calle de las Cestas, celebre per i negozi di vimini intrecciato e pelletteria fatta a mano, mentre a maggio nella vicina Plaza de la Reina si tiene lo storico mercato all aperto dell Escuraeta dedicato alla ceramica tradizionale.',
     imageKeyword: 'Plaza Redonda Valencia',
+    imageSrc: GUIDE_IMAGES.plazaRedonda,
     svgVariant: 'plaza_redonda',
     coordinates: [39.4737, -0.3765],
     address: 'Plaza Redonda, s/n, Ciutat Vella, Valencia',
@@ -130,6 +133,7 @@ export const MONUMENTS: Monument[] = [
     audioScript:
       'Davanti a voi si apre una delle facciate più spettacolari dell intera architettura barocca spagnola: il Palazzo del Marchese di Dos Aguas, nella raccolta piazzetta Rinconada García Sanchís. Il portale scolpito in alabastro nel Settecento raffigura due imponenti figure fluviali che versano acqua ai piedi della Vergine, simbolo stesso del titolo nobiliare della famiglia. All interno ha sede il Museo Nazionale della Ceramica e delle Arti Suntuarie González Martí, un tributo alla grande tradizione ceramica e serica valenciana. Oltre alle fastose sale nobiliari con carrozze d epoca e sete preziose, le collezioni ospitano la più vasta raccolta nazionale di ceramiche dall ottavo secolo fino al contemporaneo, includendo pezzi firmati da Pablo Picasso e da Santiago Calatrava.',
     imageKeyword: 'Palacio del Marques de Dos Aguas Valencia',
+    imageSrc: GUIDE_IMAGES.palazzoDosAguas,
     svgVariant: 'dos_aguas',
     coordinates: [39.4728, -0.3746],
     address: 'Rinconada García Sanchís, s/n (Poeta Querol, 2), Ciutat Vella, Valencia',
@@ -147,6 +151,7 @@ export const MONUMENTS: Monument[] = [
     audioScript:
       'Lungo Calle del Mar, nell antico Palazzo Valeriola risalente al diciassettesimo secolo, sorge uno dei poli culturali più sorprendenti della città contemporanea: il Centro d Arte Hortensia Herrero. Nato per ospitare la collezione privata della mecenate valenciana, l edificio integra con grande eleganza i resti archeologici del circo romano e delle stratificazioni storiche con oltre cento opere di più di cinquanta artisti di fama mondiale. Nelle sue sale luminose potrete ammirare installazioni monumentali e opere site specific di maestri come Anish Kapoor, Anselm Kiefer, George Baselitz, Tony Cragg, Mat Collishaw e Andreas Gursky, vivendo un dialogo continuo tra la memoria del centro antico e la creatività del ventunesimo secolo.',
     imageKeyword: 'Centro de Arte Hortensia Herrero Valencia',
+    imageSrc: GUIDE_IMAGES.centroHortensiaHerrero,
     svgVariant: 'hortensia',
     coordinates: [39.4733, -0.3728],
     address: 'Calle del Mar, 31, Ciutat Vella, Valencia',
@@ -164,6 +169,7 @@ export const MONUMENTS: Monument[] = [
     audioScript:
       'Al centro dell ampia Piazza del Municipio, oggi in gran parte pedonale e circondata da eleganti facciate e fiorai, domina il Palazzo del Comune di Valencia. All interno è possibile visitare la solenne Sala Plenaria, la luminosa Sala delle Vetrate, il celebre Balcone del Municipio e il Museo Storico Comunale, custode di antiche incisioni della città, della bandiera storica Reial Senyera e della spada di re Jaume primo. Proprio sotto questo balcone, ogni giorno dal primo al diciannove marzo alle quattordici in punto, si svolge la Mascletà: uno spettacolo pirotecnico unico al mondo che non si guarda soltanto ma si ascolta e si sente vibrare nel petto mentre il ritmo delle esplosioni cresce fino a far tremare la piazza. Chi ama i panorami può salire inoltre sulla vicina terrazza dell Ateneo Mercantil per ammirare la piazza dall alto.',
     imageKeyword: 'Plaza del Ayuntamiento Valencia',
+    imageSrc: GUIDE_IMAGES.comuneAyuntamiento,
     svgVariant: 'ayuntamiento',
     coordinates: [39.4698, -0.3765],
     address: 'Plaza del Ayuntamiento, 1, Ciutat Vella, Valencia',
@@ -181,6 +187,7 @@ export const MONUMENTS: Monument[] = [
     audioScript:
       'Vale la pena entrare nella Stazione Nord di Valencia non soltanto per prendere un treno, ma per ammirare uno dei più raffinati capolavori del modernismo europeo. Inaugurata nel millenovecentodiciassette su progetto dell architetto Demetrio Ribes secondo la corrente della Secessione viennese, la stazione rende omaggio all agricoltura e all industria valenciana. Osservate l ordine simmetrico della facciata decorata con arance, fiori d arancio e stemmi della città, quindi entrate nel vestibolo delle biglietterie: soffitti, pareti e pavimenti esplodono in mosaici policromi, ceramiche brillanti, legno intagliato e ferri battuti dalle linee geometriche ed eleganti. Proprio accanto si erge la monumentale Arena dei Tori disegnata da Sebastián Monleón Estellés, con il Museo Taurino e i suoi archi neoclassici che affacciano su Calle Xàtiva.',
     imageKeyword: 'Estacion del Norte Valencia',
+    imageSrc: GUIDE_IMAGES.stazioneNord,
     svgVariant: 'estacion_nord',
     coordinates: [39.4668, -0.3771],
     address: 'Calle de Xàtiva, 24, Valencia',
@@ -197,6 +204,7 @@ export const MONUMENTS: Monument[] = [
     audioScript:
       'Iniziate nel milletrecentonovantadue su progetto di Pere Balaguer, le Torri di Serranos rappresentano l ingresso monumentale settentrionale dell antica cinta muraria cristiana, demolita nel milleottocentosessantacinque. Costruite sia come baluardo difensivo verso la strada dei Serranos sia come solenne arco di trionfo per i viaggiatori e i re in visita, le torri servirono dal cinquecento alla fine dell ottocento anche come prigione per i nobili. Guardando verso Plaza de los Fueros vedrete la parte posteriore aperta in cinque grandi stanze con archi a sesto acuto e volte a crociera. Salendo fino alle terrazze merlate godrete di una vista magnifica sul nastro verde del Giardino del Turia e sui tetti del Carmen. Proprio ai piedi di queste torri, l ultima domenica di febbraio, la Fallera Mayor pronuncia la Crida, la chiamata ufficiale che apre la festa delle Fallas, patrimonio immateriale dell Unesco.',
     imageKeyword: 'Torres de Serranos Valencia',
+    imageSrc: GUIDE_IMAGES.torriDiSerranos,
     svgVariant: 'serranos',
     coordinates: [39.4793, -0.3759],
     address: 'Plaza de los Fueros, s/n, El Carmen, Valencia',
@@ -214,6 +222,7 @@ export const MONUMENTS: Monument[] = [
     audioScript:
       'Sul lato occidentale del centro storico si ergono le imponenti Torri de Quart, progettate da Pere Bonfill nel quindicesimo secolo prendendo a modello le torri cilindriche di Castel Nuovo a Napoli. Fino al milleottocentosettantaquattro erano chiamate Torres de la Cal, le Torri della Calce, perché tutta la calce destinata alle costruzioni cittadine doveva obbligatoriamente passare attraverso questa porta nel Settecento. Come per le Torri di Serranos, il lato interno fu lasciato aperto permettendo di ammirare le sale usate un tempo anche come prigione femminile. Avvicinando lo sguardo alle pareti esterne in pietra noterete ancora oggi le profonde scalfitture lasciate dalle palle di cannone: nel milleottocentootto queste torri svolsero infatti un ruolo eroico nel fermare l assalto delle truppe napoleoniche durante la Guerra d Indipendenza.',
     imageKeyword: 'Torres de Quart Valencia',
+    imageSrc: GUIDE_IMAGES.torriDeQuart,
     svgVariant: 'quart',
     coordinates: [39.4757, -0.3839],
     address: 'Calle de Guillem de Castro, 89, El Carmen, Valencia',
@@ -231,6 +240,7 @@ export const MONUMENTS: Monument[] = [
     audioScript:
       'Il Barrio del Carmen è il cuore storico e bohémien più dinamico di Valencia, un intreccio di strade nate tra le antiche mura arabe e quelle cristiane. Iniziate dal Portale della Valldigna, l arco aperto nel millequattrocento nella cinta islamica per collegare la città alla moreria, quindi raggiungete Calle de los Caballeros dove sorge il quattrocentesco Palau de la Generalitat con la sua scala gotica nel cortile e la Sala Nova affrescata. Proseguendo tra gallerie indipendenti, murales e botteghe di ceramiche incontrerete la cripta della Galleria Tossal con un tratto delle mura islamiche del dodicesimo secolo, l antico convento del Centro di Cultura Contemporanea del Carme e l Istituto Valenciano d Arte Moderna, l Ivam, punto di riferimento per l arte del Novecento con opere di Julio González, Ignacio Pinazo, Antoni Tàpies e James Turrell. Poco più a nord, nella vecchia fabbrica art déco di pompe idrauliche Bombas Gens, oggi rivive un grande centro dedicato alle arti digitali e immersive.',
     imageKeyword: 'Barrio del Carmen Valencia',
+    imageSrc: GUIDE_IMAGES.barrioDelCarmen,
     svgVariant: 'carmen',
     coordinates: [39.4775, -0.3806],
     address: 'Portal de la Valldigna e Calle Museo, 2, El Carmen, Valencia',
@@ -248,6 +258,7 @@ export const MONUMENTS: Monument[] = [
     audioScript:
       'Appena oltrepassato il vecchio letto del Turia davanti alle Torri di Serranos, l imponente cupola azzurra del palazzo di San Pío quinto annuncia il Museo delle Belle Arti di Valencia, la seconda galleria d arte più grande di tutta la Spagna. Le sue sale ospitano una straordinaria collezione di pale d altare del gotico valenciano, capolavori del Rinascimento e del Barocco, la sala dedicata a Francisco de Goya e soprattutto magnifiche sale consacrate ai grandi maestri valenciani della luce dell Ottocento e primo Novecento, da Ignacio Pinazo e José Benlliure fino all immortale Joaquín Sorolla. Subito alle spalle del museo si aprono i rigogliosi Giardini di Viveros, noti anche come Jardines del Real, perfetti per proseguire con una pausa all ombra prima di visitare il vicino e romantico Giardino Monforte.',
     imageKeyword: 'Museo de Bellas Artes Valencia',
+    imageSrc: GUIDE_IMAGES.museoBelleArti,
     svgVariant: 'bellas_artes',
     coordinates: [39.4791, -0.3709],
     address: 'Calle de San Pío V, 9, Valencia',
@@ -264,6 +275,7 @@ export const MONUMENTS: Monument[] = [
     audioScript:
       'Con i suoi nove chilometri di lunghezza e centoventi ettari di superficie verde, il Giardino del Turia è uno dei parchi urbani lineari più grandi d Europa e il motivo principale per cui Valencia è stata proclamata Capitale Verde Europea del duemilaventiquattro. Nato negli anni Ottanta nell antico letto del fiume Turia, deviato a sud dopo le inondazioni degli anni Cinquanta, questo corridoio ecologico funge da vera oasi climatica capace di abbassare la temperatura fino a tre gradi rispetto alle strade circostanti e ospita scoiattoli e settanta specie di uccelli. Camminando o pedalando lungo i suoi ponti storici incontrerete il luminoso Palau de la Música, progettato nel millenovecentottantasette da José María de Paredes con una grande volta vetrata e una cascata d acqua firmata da Ricardo Bofill, fino a raggiungere il celebre Parco Gulliver con i suoi giganteschi scivoli tra i giardini.',
     imageKeyword: 'Jardin del Turia Valencia',
+    imageSrc: GUIDE_IMAGES.giardiniDelTuria,
     svgVariant: 'turia',
     coordinates: [39.4694, -0.3607],
     address: 'Paseo de la Alameda, 30 e Giardino del Turia, Valencia',
@@ -298,6 +310,7 @@ export const MONUMENTS: Monument[] = [
     audioScript:
       'Proprio di fronte al complesso di Calatrava, in Plaza Monteolivete, il Museo Fallero vi permette di vivere tutto l anno l emozione delle Fallas, la grande festa valenciana dichiarata Patrimonio Culturale Immateriale dell Unesco nel duemilasedici. Ogni anno dal quindici al diciannove marzo la città si riempie di oltre ottocento monumenti scultorei in legno e cartapesta ricchi di satira sull attualità, che bruciano nella spettacolare notte della Cremà dopo giorni di bande musicali, luminarie a Ruzafa, Mascletàs e la commovente Offerta di Fiori alla patrona. Una sola figura tra tutte, chiamata ninot, viene risparmiata dalle fiamme per voto popolare: nelle sale di questo museo potrete ammirare proprio l intera collezione di ninots salvati dal millenovecentotrentaquattro fino a oggi, insieme ai manifesti artistici storici della festa.',
     imageKeyword: 'Museo Fallero Valencia',
+    imageSrc: GUIDE_IMAGES.museoFallero,
     svgVariant: 'fallero',
     coordinates: [39.4596, -0.3586],
     address: 'Plaza de Monteolivete, 4, Valencia',
@@ -316,6 +329,7 @@ export const MONUMENTS: Monument[] = [
     audioScript:
       'Valencia è stata nominata Capitale Mondiale del Design nel duemilaventidue e Città Creativa Unesco nel duemilaventitré, e nessun luogo racconta meglio questo spirito del binomio tra l elegante Eixample e la vivace Ruzafa. Partite dal Mercado de Colón, in Calle Jorge Juan: inaugurato all inizio del Novecento come mercato alimentare dell alta borghesia, oggi accoglie sotto i suoi archi modernisti in ferro e mattoni rossi una ventina di locali tra horchaterías storiche, fioristi e caffè gourmet. Scendendo poi verso sud lungo le vie alberate entrerete a Ruzafa, il celebre Soho valenciano, animato dal mercato rionale colorato, botteghe di design indipendente, librerie, torrefazioni artigianali e splendide illuminazioni stradali durante le Fallas.',
     imageKeyword: 'Mercado de Colon and Ruzafa Valencia',
+    imageSrc: GUIDE_IMAGES.mercadoDeColonRuzafa,
     svgVariant: 'colon',
     coordinates: [39.4658, -0.3705],
     address: 'Calle de Jorge Juan, 19 e Plaza Barón de Cortés, Valencia',
@@ -349,6 +363,7 @@ export const MONUMENTS: Monument[] = [
     audioScript:
       'A soli dieci chilometri a sud della città, facilmente raggiungibile anche con gli autobus ventiquattro e venticinque o in bicicletta, vi attende una delle zone umide più preziose d Europa: il Parco Naturale dell Albufera. Tra le spiagge selvagge e le dune di El Saler e La Devesa si estende la grande laguna d acqua dolce circondata dalle storiche risaie della Huerta valenciana, dove fin dall ottavo secolo gli arabi introdussero la coltivazione del riso oggi declinata nelle tre varietà locali Bomba, Senia e Bahía. È proprio qui, nel villaggio di pescatori di El Palmar tra capanne tradizionali chiamate barracas e cascine alquerías, che nacque la ricetta originale della paella valenciana. Al calar del sole salite al molo di Gola de Pujol o a El Palmar su una tipica imbarcazione piatta chiamata albuferenc per scivolare nel silenzio tra gli uccelli acquatici mentre il cielo si tinge d oro e arancio.',
     imageKeyword: 'Parque Natural de la Albufera Valencia',
+    imageSrc: GUIDE_IMAGES.parcoAlbufera,
     svgVariant: 'albufera',
     coordinates: [39.3358, -0.3347],
     address: 'El Palmar e Molo di Gola de Pujol, Albufera, Valencia',
@@ -365,6 +380,7 @@ export const MONUMENTS: Monument[] = [
     audioScript:
       'All estremità occidentale del Giardino del Turia si apre il verde Parco di Cabecera, oltre centocinquantamila metri quadrati di sentieri segnalati e un grande lago dove noleggiare canoe o pattini a forma di cigno. Proprio qui sorge il Bioparc Valencia, uno dei parchi naturalistici più innovativi d Europa grazie al concetto di zoo-immersione senza gabbie visibili. Camminando tra rocce scolpite, corsi d acqua e vegetazione africana vi sembrerà di condividere lo stesso orizzonte naturale con giraffe, elefanti, rinoceronti, lemuri del Madagascar e gorilla, in un percorso pensato per educare alla tutela della biodiversità prima di tornare verso il centro cittadino lungo i sentieri del parco lineare.',
     imageKeyword: 'Bioparc Valencia',
+    imageSrc: GUIDE_IMAGES.bioparcCabecera,
     svgVariant: 'bioparc',
     coordinates: [39.4783, -0.4076],
     address: 'Av. Pío Baroja, 3, Parco di Cabecera, Valencia',
@@ -404,6 +420,7 @@ export const GASTRONOMY_VENUES: GastronomyVenue[] = [
     audioScript:
       'Nel cuore di Ciutat Vella, a pochi passi da Plaza de la Reina e dal Palazzo del Marqués de Dos Aguas, il Café Madrid è una tappa leggendaria citata in ogni storia della città. Epicentro della società bohémienne valenciana negli anni Quaranta e Cinquanta, è proprio tra questi tavoli che nacque l Agua de València, il celebre cocktail locale preparato con succo fresco di arance dolci valenciane, cava spagnolo ghiacciato e un tocco di gin e vodka. Ristrutturato con grande eleganza all interno del boutique hotel Marqués House, conserva tutto il fascino classico per brindare con una caraffa condivisa al tramonto.',
     imageKeyword: 'Agua de Valencia Cafe Madrid',
+    imageSrc: GUIDE_IMAGES.cafeMadrid,
     svgVariant: 'cafe_madrid',
     coordinates: [39.4735, -0.3752],
   },
@@ -420,6 +437,7 @@ export const GASTRONOMY_VENUES: GastronomyVenue[] = [
     audioScript:
       'Sotto le spettacolari volte in ferro e vetro del Mercato Centrale, il bancone firmato dallo chef stellato valenciano Ricard Camarena trasforma i prodotti delle novecentocinquantanove bancarelle in tapas espresse di altissimo livello. Qui potrete vivere anche il rito sacro dell esmorzaret, la sostanziosa pausa valenciana di metà mattina accompagnata da arachidi locali chiamate cacaus del collaret, olive e sottaceti, oppure ordinare l esgarraet tradizionale, preparato con peperoni rossi arrostiti, baccalà sfilacciato sotto sale e olio extravergine, abbinato a un calice di vino bianco della denominazione València.',
     imageKeyword: 'Central Bar Mercado Central Valencia',
+    imageSrc: GUIDE_IMAGES.centralBar,
     svgVariant: 'central_bar',
     coordinates: [39.4737, -0.3791],
   },
@@ -436,6 +454,7 @@ export const GASTRONOMY_VENUES: GastronomyVenue[] = [
     audioScript:
       'Affacciata ai piedi dello slanciato campanile di Santa Catalina, questa horchatería storica celebra da oltre due secoli una delle eccellenze della Huerta valenciana: la chufa, o zigolo dolce, coltivata nei campi periurbani dichiarati patrimonio agricolo mondiale dalla Fao. Da questi piccoli tuberi si ricava l horchata, una bevanda vegetale vellutata, fresca e dissetante da gustare rigorosamente accompagnata dai fartons caldi o glassati, insieme ai dolci di radice araba fatti con mandorle e miele come i rosigons o l arnadí. Durante la festa delle Fallas, non lasciatevi sfuggire nei dintorni anche le tradizionali frittelle di zucca appena fritte.',
     imageKeyword: 'Horchata de Chufa con Fartons Valencia',
+    imageSrc: GUIDE_IMAGES.horchateriaSantaCatalina,
     svgVariant: 'horchata',
     coordinates: [39.4743, -0.3765],
   },
@@ -452,6 +471,7 @@ export const GASTRONOMY_VENUES: GastronomyVenue[] = [
     audioScript:
       'A pochissimi passi dalla Basilica e dalla Cattedrale, il Café de las Horas sorprende con un interno teatrale tra specchi dorati, librerie, lampadari e velluti rossi che fondono lo spirito del caffè letterario parigino con il salotto vittoriano. È uno dei locali più iconici consigliati dalla guida ufficiale della città per assaggiare l Agua de València preparata sul momento con succo d arance dolci di stagione. Attenzione soltanto alla sua dolcezza agrumata che può ingannare: condividetela lentamente in compagnia assaporando la magia serale della Città Vecchia.',
     imageKeyword: 'Agua de Valencia Cafe de las Horas',
+    imageSrc: GUIDE_IMAGES.cafeDeLasHoras,
     svgVariant: 'agua_valencia',
     coordinates: [39.4771, -0.3756],
   },
@@ -468,6 +488,7 @@ export const GASTRONOMY_VENUES: GastronomyVenue[] = [
     audioScript:
       'Situato lungo l elegante Calle de los Caballeros tra antichi palazzi nobiliari, il Café Sant Jaume occupa gli spazi di un affascinante locale storico che conserva ancora antiche scaffalature in legno e atmosfera d altri tempi. Citato tra i templi classici dell Agua de València nel centro antico, è il punto di partenza perfetto quando cala il sole e il Barrio del Carmen si anima di voci, musica e tavolini all aperto tra Plaza del Tossal e Piazza della Vergine.',
     imageKeyword: 'Cafe Sant Jaume El Carmen Valencia',
+    imageSrc: GUIDE_IMAGES.cafeSantJaume,
     svgVariant: 'montana',
     coordinates: [39.4765, -0.3792],
   },
@@ -484,6 +505,7 @@ export const GASTRONOMY_VENUES: GastronomyVenue[] = [
     audioScript:
       'Sotto le imponenti capriate in ferro battuto e mattoni del Mercado de Colón, Mi Cub incarna perfettamente l incontro valenciano tra design contemporaneo e prodotti a chilometro zero della Huerta. Qui la spesa dei piccoli banchi tradizionali del mercato si trasforma in piatti freschi da condividere, insalata valenciana, verdure grigliate e crocchette di stagione, da accompagnare con un vermouth artigianale o con una caraffa di Agua de València osservando il via vai elegante dell Eixample.',
     imageKeyword: 'Mi Cub Mercado de Colon Valencia',
+    imageSrc: GUIDE_IMAGES.micubColon,
     svgVariant: 'tapineria',
     coordinates: [39.4687, -0.3688],
   },
@@ -500,6 +522,7 @@ export const GASTRONOMY_VENUES: GastronomyVenue[] = [
     audioScript:
       'Nel piano inferiore luminoso del Mercado de Colón, la storica famiglia di maestri horchateros di Alboraya porta nel cuore moderno di Valencia la ricetta tradizionale dal millenovecentoquarantanove. Preparata ogni giorno con chufa selezionata e servita ben fredda insieme ai fartons soffici o sfogliati, questa sosta dolce rappresenta il perfetto rito pomeridiano prima di passeggiare verso il Giardino del Turia o verso le vie creative di Ruzafa.',
     imageKeyword: 'Horchateria Daniel Mercado de Colon',
+    imageSrc: GUIDE_IMAGES.horchateriaDaniel,
     svgVariant: 'daniel',
     coordinates: [39.4689, -0.3685],
   },
@@ -516,6 +539,7 @@ export const GASTRONOMY_VENUES: GastronomyVenue[] = [
     audioScript:
       'Nel cuore vivace di Ruzafa, il quartiere che molti chiamano il Soho valenciano per la concentrazione di gallerie, design e ristoranti creativi, Canalla Bistro unisce l anima giocosa della cucina d autore di Ricard Camarena con la materia prima del territorio. Tra interni dal design caldo e contemporaneo, qui si condividono tapas originali che rileggono i sapori del Mediterraneo e della cucina internazionale, accompagnate da vini locali delle denominazioni València e Utiel-Requena a base di uve autoctone Bobal e Monastrell.',
     imageKeyword: 'Canalla Bistro Ruzafa Valencia',
+    imageSrc: GUIDE_IMAGES.canallaBistro,
     svgVariant: 'canalla',
     coordinates: [39.4638, -0.3721],
   },
@@ -532,6 +556,7 @@ export const GASTRONOMY_VENUES: GastronomyVenue[] = [
     audioScript:
       'Tra le case a maioliche colorate di El Cabanyal, la storica Bodega Casa Montaña accoglie dal milleottocentotrentasei viaggiatori e residenti tra alte botti in rovere ed etichette rare delle cantine di Utiel-Requena e València. È l indirizzo perfetto per assaggiare i piccoli tesori del mare locale descritti nella tradizione marinara: le clóchinas, cozze valenciane più piccole e saporite di quelle atlantiche, le telline alla piastra con aglio e prezzemolo, la mojama sotto sale e le patatas bravas servite sul bancone in marmo.',
     imageKeyword: 'Bodega Casa Montana tapas Valencia',
+    imageSrc: GUIDE_IMAGES.bodegaCasaMontana,
     svgVariant: 'montana',
     coordinates: [39.4666, -0.3315],
   },
@@ -548,6 +573,7 @@ export const GASTRONOMY_VENUES: GastronomyVenue[] = [
     audioScript:
       'All ingresso della Marina di Valencia, al piano terra dell iconico edificio Veles e Vents disegnato da David Chipperfield e Fermín Vázquez, La Marítima celebra l incontro tra architettura contemporanea e cucina di mare valenciana. Qui, a pochi passi dalle onde e dai catamarani, potrete gustare oltre quaranta sfumature della cultura del riso e dei piatti di pesce, dal tradizionale suquet de peix in brodo saporito alle crocchette di mare, godendovi la luce scintillante del Mediterraneo sulle terrazze affacciate sul porto.',
     imageKeyword: 'La Maritima Veles e Vents Valencia',
+    imageSrc: GUIDE_IMAGES.laMaritima,
     svgVariant: 'maritima',
     coordinates: [39.4614, -0.3247],
   },
@@ -564,6 +590,7 @@ export const GASTRONOMY_VENUES: GastronomyVenue[] = [
     audioScript:
       'Affacciata dal milleottocentonovantotto direttamente sulla passeggiata della spiaggia, La Pepica è una vera istituzione del lungomare valenciano. Qui amavano fermarsi Joaquín Sorolla, dopo aver dipinto la luce della Malvarrosa, ed Ernest Hemingway. La specialità da ordinare è l arroz a banda, il riso dei pescatori cotto in un ricco brodo di pesce di scoglio e servito con salsa alioli, oppure una grande paella ai frutti di mare condivisa ascoltando il rumore delle onde.',
     imageKeyword: 'La Pepica Valencia beach paella',
+    imageSrc: GUIDE_IMAGES.laPepica,
     svgVariant: 'pepica',
     coordinates: [39.4661, -0.3227],
   },
@@ -580,6 +607,7 @@ export const GASTRONOMY_VENUES: GastronomyVenue[] = [
     audioScript:
       'Proprio dietro la Cattedrale e Piazza della Regina si apre l enclave pedonale del Mercado de Tapineria, due piazzette soleggiate circondate da botteghe creative di design valenciano e tavolini all aperto. È il rifugio ideale per concedersi un vermouth fresco, una fetta di tortilla appena fatta, formaggi e tapas locali godendosi l accoglienza rilassata di Valencia lontano dalle vie più affollate.',
     imageKeyword: 'Mercado de Tapineria Valencia',
+    imageSrc: GUIDE_IMAGES.mercadoTapineria,
     svgVariant: 'tapineria',
     coordinates: [39.4748, -0.3746],
   },
@@ -596,6 +624,7 @@ export const GASTRONOMY_VENUES: GastronomyVenue[] = [
     audioScript:
       'Tra le risaie di varietà Bomba, Senia e Bahía nel Parco Naturale dell Albufera, le terrazze di Nou Racó si affacciano direttamente sulle acque calme del lago nei pressi di El Palmar. È il luogo ideale per assaggiare i due piatti identitari della laguna: l all i pebre, lo stufato tradizionale dei pescatori a base di anguille fresche dell Albufera, patate, aglio e paprika dolce, e la paella valenciana o l arroz del senyoret cucinati secondo la tradizione della terra in cui il riso arrivò oltre milleduecento anni fa.',
     imageKeyword: 'Albufera El Palmar paella Valencia',
+    imageSrc: GUIDE_IMAGES.nouRaco,
     svgVariant: 'nouraco',
     coordinates: [39.3218, -0.3211],
   },
